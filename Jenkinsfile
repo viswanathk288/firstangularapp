@@ -16,4 +16,9 @@ pipeline {
                 // The parameter value chosen by the user is passed here dynamically
                 checkout([$class: 'GitSCM', 
                     branches: [[name: "${params.BRANCH_OR_TAG}"]], 
-                    userRemoteConfigs: [[url: '
+                    userRemoteConfigs: [[url: 'https://github.com/viswanathk288/firstangularapp.git']]
+                ])
+            }
+        }
+    }
+}
