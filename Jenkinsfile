@@ -4,7 +4,7 @@ pipeline {
         gitParameter(
             name: 'BRANCH_OR_TAG', 
             type: 'PT_BRANCH_TAG', 
-            defaultValue: 'master', 
+            defaultValue: 'main', 
             description: 'Select the branch or tag to deploy',
             sortMode: 'DESCENDING_SMART',
             selectedValue: 'DEFAULT'
